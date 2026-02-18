@@ -1,0 +1,64 @@
+
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Sabrina Ferilli</title>
+</head>
+
+<body bgcolor="#f2e6ff">
+
+    <h1 align="center">
+        <font face="Arial" color="#4b0082">
+            Sabrina Ferilli
+        </font>
+    </h1>
+
+    <h2 align="center">
+        <font face="Arial" color="#663399">
+            - Biografia -
+        </font>
+    </h2>
+
+    <p align="right">
+        <font face="Arial" color="#333333">
+            Sabrina Ferilli è un’attrice e conduttrice televisiva italiana,
+            nata a <a href="https://it.wikipedia.org/wiki/Roma" target="_blank">Roma</a>
+            il 28 giugno 1964. È diventata famosa grazie alle sue interpretazioni
+            nel cinema e nella televisione italiana, distinguendosi per ruoli
+            sia drammatici che comici. È considerata una delle attrici più amate
+            del panorama italiano.
+        </font>
+    </p>
+
+    <div align="center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Sabrina_Ferilli_2018.jpg"
+             alt="Sabrina Ferilli"
+             width="300">
+    </div>
+
+    <h3 align="center">
+        <font face="Arial" color="#4b0082">
+            Preferiti
+        </font>
+    </h3>
+
+
+    <table align="center" width="50%" height="50%" border="5" bgcolor="#e0ccff">
+        <tr>
+            <td align="center">Film</td>
+            <td align="center">Serie</td>
+            <td align="center">Attori in collaborazione</td>
+            <td align="center">Genere</td>
+            <td align="center">Battuta famosa</td>
+        </tr>
+        <tr>
+            <td align="center">La grande bellezza</td>
+            <td align="center">Suburra</td>
+            <td align="center">Toni Servillo</td>
+            <td align="center">Drammatico</td>
+            <td align="center">“La bellezza non basta”</td>
+        </tr>
+    </table>
+
+</body>
+</html>
